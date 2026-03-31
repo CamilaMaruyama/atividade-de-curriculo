@@ -1,0 +1,87 @@
+/* Fundo geral */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+
+/* Container principal */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #333;
+}
+
+header h3 {
+  margin: 10px 0;
+  color: #666;
+  font-weight: normal;
+}
+
+/* Links */
+.links a {
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.links a:hover {
+  color: #764ba2;
+}
+
+/* Cards (seções) */
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Títulos */
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Lista de habilidades */
+.skills {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  background: #667eea;
+  color: white;
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 14px;
+
+  
+}
